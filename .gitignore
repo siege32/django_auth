@@ -1,0 +1,17 @@
+.env
+image.png
+
+venv/
+.pylintrc
+
+.vscode/
+__pycache__/
+.DS_Store/
+.ruff_cache/
+.idea
+django.log
+security.log
+
+db.sqlite3
+media/
+debug.log
